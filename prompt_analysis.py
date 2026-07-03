@@ -1351,7 +1351,7 @@ add_text(sl,
 sl = new_slide(prs)
 slide_header(sl, 'Anomalies & Edge Cases', 'Internal users · duplicates · unexpected formats · extremely long prompts', accent=OLIVE)
 
-stat_box(sl, f'{len(df_clueso):,}',  f'Internal prompts\n(excluded from all stats)',    0.5, 1.1, 3.0, 1.0, LT_WARM, OLIVE)
+stat_box(sl, f'{len(df_internal):,}',  f'Internal prompts\n(excluded from all stats)',    0.5, 1.1, 3.0, 1.0, LT_WARM, OLIVE)
 stat_box(sl, f'{dupes_before}',      'Duplicate guide_ids\n(removed, kept first)',        3.7, 1.1, 3.0, 1.0, LT_WARM, OLIVE)
 stat_box(sl, f'{len(url_only)}',     'URL-only prompts',                                  6.9, 1.1, 2.8, 1.0, LT_RED,  RED)
 stat_box(sl, f'{len(code_json)}',    'Code/JSON prompts',                                 9.9, 1.1, 2.8, 1.0, LT_RED,  RED)
