@@ -53,7 +53,7 @@ The CSV must have these columns:
 The script excludes rows where `email` ends in `@your-company.com` from the main analysis. Update this filter:
 
 ```python
-clueso_mask = raw.email.fillna('').str.lower().str.endswith('@your-company.com')
+internal_mask = raw.email.fillna('').str.lower().str.endswith('@your-company.com')
 ```
 
 ### Run

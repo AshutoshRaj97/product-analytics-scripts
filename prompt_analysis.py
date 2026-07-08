@@ -112,9 +112,9 @@ raw = pd.read_csv(DATA_PATH)
 print(f"  Raw rows: {len(raw)}")
 
 # Separate internal users (exclude from main analysis)
-clueso_mask = raw.email.fillna('').str.lower().str.endswith('@your-company.com')
-df_internal = raw[clueso_mask].copy()
-df_raw      = raw[~clueso_mask].copy()
+internal_mask = raw.email.fillna('').str.lower().str.endswith('@your-company.com')
+df_internal = raw[internal_mask].copy()
+df_raw      = raw[~internal_mask].copy()
 print(f"  Internal rows (excluded): {len(df_internal)}")
 
 # Deduplicate on guide_id (keep first)
